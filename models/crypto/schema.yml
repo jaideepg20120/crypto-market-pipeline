@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_crypto_prices
+    columns:
+      - name: coin_id
+        tests:
+          - not_null
+
+      - name: symbol
+        tests:
+          - not_null
+
+      - name: current_price
+        tests:
+          - not_null
